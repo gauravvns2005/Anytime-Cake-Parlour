@@ -1,0 +1,494 @@
+
+.home-page-wrapper {
+  overflow-x: hidden;
+}
+
+
+.hero-section {
+  background-color: var(--blush-bg);
+  border-bottom: 1.5px solid var(--border-color);
+  padding: 48px 0;
+  position: relative;
+}
+
+.hero-container {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 40px;
+  align-items: center;
+}
+
+.hero-badge-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: var(--white);
+  border: 1px solid var(--border-color);
+  border-radius: 0px !important;
+  padding: 4px 10px;
+  font-size: 0.68rem;
+  font-weight: 800;
+  color: var(--rose-primary);
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  margin-bottom: 14px;
+}
+
+.hero-script-headline {
+  font-family: var(--font-script);
+  font-size: 3.4rem;
+  font-weight: 400;
+  color: var(--rose-primary);
+  line-height: 1;
+  margin-bottom: 10px;
+}
+
+.hero-subtext {
+  font-size: 0.95rem;
+  color: var(--secondary);
+  margin-bottom: 20px;
+  max-width: 480px;
+  line-height: 1.55;
+}
+
+.hero-cta-wrapper {
+  display: flex;
+  gap: 12px;
+}
+
+
+.hero-slider-controls {
+  display: flex;
+  align-items: center;
+  margin-top: 24px;
+}
+
+.hero-dots-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.hero-dot-pill {
+  width: 10px;
+  height: 10px;
+  border-radius: 50% !important;
+  background: var(--border-color);
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  padding: 0;
+}
+
+.hero-dot-pill.active {
+  width: 28px;
+  border-radius: 10px !important;
+  background: var(--rose-primary);
+}
+
+
+.hero-banner-visual {
+  position: relative;
+  border: 1.5px solid var(--border-color);
+  border-radius: 0px !important;
+  background: var(--white);
+  padding: 10px;
+}
+
+.hero-main-cake-img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  border-radius: 0px !important;
+  display: block;
+}
+
+.hero-floating-badge {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  background: var(--white);
+  border: 1.5px solid var(--border-color);
+  border-radius: 0px !important;
+  padding: 10px 16px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.hero-floating-badge strong {
+  display: block;
+  font-size: 0.85rem;
+  color: var(--secondary);
+}
+
+.hero-floating-badge span {
+  font-size: 0.72rem;
+  color: var(--text-muted);
+}
+
+
+.categories-section {
+  background-color: var(--bg-color);
+}
+
+.categories-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+/* SWIGGY / ZOMATO STYLE CIRCULAR CATEGORIES */
+.circle-categories-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 28px;
+  flex-wrap: wrap;
+  padding: 10px 0;
+}
+
+.circle-category-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.circle-category-link {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+}
+
+.circle-avatar-frame {
+  width: 95px;
+  height: 95px;
+  border-radius: 50% !important;
+  overflow: hidden;
+  position: relative;
+  border: 2.5px solid var(--border-color);
+  background: var(--white);
+  box-shadow: 0 6px 18px rgba(30, 18, 21, 0.08);
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  padding: 3px;
+}
+
+.circle-avatar-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50% !important;
+  transition: transform 0.4s ease;
+}
+
+.circle-category-link:hover .circle-avatar-frame {
+  border-color: var(--rose-primary);
+  box-shadow: 0 8px 24px rgba(232, 93, 117, 0.25);
+}
+
+.circle-category-link:hover .circle-avatar-frame img {
+  transform: scale(1.1);
+}
+
+.circle-category-title {
+  font-family: var(--font-heading);
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--secondary);
+  letter-spacing: 0.2px;
+  max-width: 110px;
+  text-align: center;
+  line-height: 1.25;
+  transition: color 0.2s ease;
+}
+
+.circle-category-link:hover .circle-category-title {
+  color: var(--rose-primary);
+}
+
+
+.holiday-banner-section {
+  background-color: var(--bg-color);
+}
+
+.holiday-banner-card {
+  background: linear-gradient(135deg, #FFFDFB 0%, #F8ECEE 100%);
+  border: 1.5px solid var(--border-color);
+  border-radius: 0px !important;
+  display: grid;
+  grid-template-columns: 0.95fr 1.05fr;
+  overflow: hidden;
+  min-height: 340px;
+  align-items: stretch;
+  box-shadow: 0 8px 30px rgba(30, 18, 21, 0.04);
+}
+
+.holiday-left-visual {
+  width: 100%;
+  height: 100%;
+  min-height: 340px;
+  overflow: hidden;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border-right: 1.5px solid var(--border-color);
+  background: #2A1A1D;
+}
+
+.holiday-left-visual img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center center;
+  border-radius: 0px !important;
+  display: block;
+  transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.holiday-banner-card:hover .holiday-left-visual img {
+  transform: scale(1.06);
+}
+
+.deal-image-floating-badge {
+  position: absolute;
+  bottom: 16px;
+  left: 16px;
+  background: var(--white);
+  border: 1.5px solid var(--border-color);
+  padding: 6px 14px;
+  font-size: 0.72rem;
+  font-weight: 800;
+  color: var(--secondary);
+  letter-spacing: 1px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  z-index: 2;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.holiday-right-content {
+  padding: 28px 32px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  height: 100%;
+}
+
+.offer-header-row {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.discount-pill-badge {
+  background-color: var(--secondary);
+  color: var(--white);
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+  padding: 4px 12px;
+  border-radius: 0px !important;
+  text-transform: uppercase;
+}
+
+.offer-counter-pill {
+  font-size: 0.78rem;
+  color: var(--rose-primary);
+  font-weight: 800;
+  letter-spacing: 0.5px;
+}
+
+.holiday-script-title {
+  font-family: var(--font-script);
+  font-size: 2.8rem;
+  color: var(--rose-primary);
+  line-height: 1;
+  margin-bottom: 6px;
+}
+
+.holiday-sub-desc {
+  font-size: 0.92rem;
+  color: var(--text-muted);
+  margin-bottom: 16px;
+  line-height: 1.5;
+}
+
+.live-countdown-container {
+  background: var(--white);
+  border: 1.5px solid var(--border-color);
+  border-radius: 0px !important;
+  padding: 10px 16px;
+  margin-bottom: 18px;
+  width: 100%;
+  max-width: 440px;
+}
+
+.countdown-title {
+  font-size: 0.72rem;
+  font-weight: 800;
+  color: var(--rose-primary);
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.countdown-clock-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.clock-box {
+  background: var(--secondary);
+  color: var(--white);
+  padding: 8px 12px;
+  min-width: 52px;
+  text-align: center;
+  border-radius: 0px !important;
+}
+
+.clock-num {
+  font-family: var(--font-heading);
+  font-size: 1.35rem;
+  font-weight: 800;
+  color: #FFD700;
+  display: block;
+  line-height: 1;
+}
+
+.clock-label {
+  font-size: 0.58rem;
+  font-weight: 700;
+  letter-spacing: 0.6px;
+  color: #DDD;
+  display: block;
+  margin-top: 3px;
+}
+
+.clock-colon {
+  font-size: 1.3rem;
+  font-weight: 800;
+  color: var(--secondary);
+}
+
+.holiday-action-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.coupon-copy-btn {
+  padding: 11px 20px !important;
+  font-size: 0.8rem !important;
+}
+
+.offer-cta-btn {
+  padding: 11px 22px !important;
+  font-size: 0.8rem !important;
+}
+
+.offer-next-btn {
+  padding: 10px 16px !important;
+  font-size: 0.8rem !important;
+}
+
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+
+.faq-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.faq-item {
+  background: var(--white);
+  border: 1.5px solid var(--border-color);
+  border-radius: 0px !important;
+  overflow: hidden;
+  transition: var(--transition);
+}
+
+.faq-item.open {
+  border-color: var(--rose-primary);
+}
+
+.faq-question {
+  width: 100%;
+  padding: 20px 24px;
+  background: transparent;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--secondary);
+  text-align: left;
+}
+
+.faq-icon {
+  color: var(--rose-primary);
+  transition: transform 0.3s ease;
+}
+
+.faq-item.open .faq-icon {
+  transform: rotate(180deg);
+}
+
+.faq-answer {
+  padding: 0 24px 20px 24px;
+  font-size: 0.95rem;
+  color: var(--text-muted);
+  line-height: 1.6;
+}
+
+
+@media (max-width: 1200px) {
+  .products-grid { grid-template-columns: repeat(3, 1fr); }
+  .categories-grid { grid-template-columns: repeat(3, 1fr); }
+  .hero-script-headline { font-size: 3rem; }
+}
+
+@media (max-width: 992px) {
+  .hero-container { grid-template-columns: 1fr; gap: 32px; text-align: center; }
+  .hero-subtext { margin: 0 auto 20px auto; }
+  .hero-cta-wrapper { justify-content: center; }
+  .categories-grid { grid-template-columns: repeat(3, 1fr); }
+  .holiday-banner-card { grid-template-columns: 1fr; }
+  .holiday-right-content { padding: 24px; }
+  .products-grid { grid-template-columns: repeat(3, 1fr); }
+}
+
+@media (max-width: 768px) {
+  .products-grid { grid-template-columns: repeat(2, 1fr); gap: 16px; }
+  .categories-grid { grid-template-columns: repeat(2, 1fr); gap: 14px; }
+}
+
+@media (max-width: 576px) {
+  .hero-script-headline { font-size: 2.3rem; }
+  .hero-main-cake-img { height: 230px; }
+  .categories-grid { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+  .category-img-frame { height: 120px; }
+  .products-grid { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+  .holiday-script-title { font-size: 1.8rem; }
+  .clock-box { min-width: 40px; padding: 4px 6px; }
+  .clock-num { font-size: 1rem; }
+}
